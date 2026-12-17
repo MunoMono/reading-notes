@@ -14,7 +14,7 @@ source_type: "Core text"
 project_tags:
   - "Theoretical framework"
 generated_at: "14 Oct 2026"
-last_updated: "17 Dec 2026, 11:05"
+last_updated: "17 Dec 2026, 11:44"
 zotero_filing_path: "Theoretical framework / 4. Feminist + situated knowledge / a) Canon + intellectual lineage"---
 # Bibliographic basis and scope
 

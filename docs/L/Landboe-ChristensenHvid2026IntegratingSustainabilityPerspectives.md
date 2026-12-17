@@ -15,7 +15,7 @@ literature_cluster: "Contemporary bridge literature"
 zotero_filing_path: "Theoretical framework / 1. Critical design historiography / c) Contemporary bridge literature"
 source_type: "Contemporary bridge literature"
 generated_at: "17 Dec 2026"
-last_updated: "17 Dec 2026, 11:05"
+last_updated: "17 Dec 2026, 11:44"
 epde_collection: "E&PDE 2027 conference paper / 04 Contemporary design education and critique"
 project_tags:
   - "Theoretical framework"
