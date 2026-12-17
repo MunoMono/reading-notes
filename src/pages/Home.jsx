@@ -21,6 +21,7 @@ const PHD_YEAR_2_RANGE = {
 const TEMPORARY_PROJECT_TAGS = ["Turin conference"];
 const TURIN_PROJECT_TAGS = ["Turin", "Turin conference"];
 const THEORETICAL_FRAMEWORK_TAG = "Theoretical framework";
+const EPDE_TAG = "E&PDE";
 
 function fmtDateInput(d) {
   if (!d) return "";
@@ -349,7 +350,7 @@ export default function Home() {
             <button
               type="button"
               className={`preset-chip ${turinFilterActive ? "is-active" : ""}`}
-              onClick={() => setTurinFilterActive((active) => !active)}
+              onClick={() => { setTurinFilterActive((active) => !active); if (projectTagFilter === EPDE_TAG) setProjectTagFilter(null); }}
             >
               Turin
             </button>
@@ -359,6 +360,17 @@ export default function Home() {
               onClick={() => setProjectTagFilter((tag) => tag === THEORETICAL_FRAMEWORK_TAG ? null : THEORETICAL_FRAMEWORK_TAG)}
             >
               Theoretical framework
+            </button>
+            <button
+              type="button"
+              aria-pressed={projectTagFilter === EPDE_TAG}
+              className={`preset-chip ${projectTagFilter === EPDE_TAG ? "is-active" : ""}`}
+              onClick={() => {
+                setTurinFilterActive(false);
+                setProjectTagFilter((tag) => tag === EPDE_TAG ? null : EPDE_TAG);
+              }}
+            >
+              E&amp;PDE
             </button>
           </div>
 
