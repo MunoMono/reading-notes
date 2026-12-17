@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T10:49:10.515Z",
+  "updatedAt": "2026-12-17T11:04:10.787Z",
   "entries": [
     {
       "letter": "A",
@@ -1583,8 +1583,8 @@
       "authors": "Haraway, Donna",
       "year": "1988",
       "journal": "Feminist Studies",
-      "doi": "10.2307/3178066.",
-      "url": "",
+      "doi": "10.2307/3178066",
+      "url": "https://doi.org/10.2307/3178066",
       "citation_key": "2026SituatedKnowledgesScience",
       "displayTitle": "Haraway, Donna (1988). Situated knowledges: the science question in feminism and the privilege of partial perspective — Feminist Studies",
       "theoretical_framework_area_id": "4",
@@ -1594,14 +1594,15 @@
       "zotero_filing_path": "Theoretical framework / 4. Feminist + situated knowledge / a) Canon + intellectual lineage",
       "source_type": "Core text",
       "project_tags": [
-        "Theoretical framework"
+        "Theoretical framework",
+        "E&PDE"
       ],
       "literature_clusters": [
         "a) Canon + intellectual lineage"
       ],
-      "noteDate": "01 Oct 2026, 09:29",
-      "noteDateMs": 1790843340000,
-      "mtimeMs": 1790843642963.3125,
+      "noteDate": "17 Dec 2026",
+      "noteDateMs": 1797465600000,
+      "mtimeMs": 1797505450662.7432,
       "category": "4. Feminist + situated knowledge"
     },
     {
@@ -3178,6 +3179,36 @@
     },
     {
       "letter": "S",
+      "slug": "Schon1983ReflectivePractitionerHow",
+      "path": "/docs/S/Schon1983ReflectivePractitionerHow.md",
+      "title": "The reflective practitioner: how professionals think in action",
+      "authors": "Schön, Donald A.",
+      "year": "1983",
+      "journal": "",
+      "doi": "",
+      "url": "",
+      "citation_key": "Schon1983ReflectivePractitionerHow",
+      "displayTitle": "Schön, Donald A. (1983). The reflective practitioner: how professionals think in action",
+      "theoretical_framework_area_id": "1",
+      "theoretical_framework_area": "Critical design historiography",
+      "literature_cluster_id": "a",
+      "literature_cluster": "Canon + intellectual lineage",
+      "zotero_filing_path": "Theoretical framework / 1. Critical design historiography / a) Canon + intellectual lineage",
+      "source_type": "Core text",
+      "project_tags": [
+        "Theoretical framework",
+        "E&PDE"
+      ],
+      "literature_clusters": [
+        "a) Canon + intellectual lineage"
+      ],
+      "noteDate": "17 Dec 2026",
+      "noteDateMs": 1797465600000,
+      "mtimeMs": 1797505450662.9373,
+      "category": "1. Critical design historiography"
+    },
+    {
+      "letter": "S",
       "slug": "Selyshcheva2026GenerativeAIHistorical",
       "path": "/docs/S/Selyshcheva2026GenerativeAIHistorical.md",
       "title": "Generative AI as a historical source: source criticism, citation integrity, and the jagged frontier of digital history",
@@ -3322,6 +3353,36 @@
       "noteDateMs": 1773792000000,
       "mtimeMs": 1797504136126.3372,
       "category": "3. Critical computational approaches"
+    },
+    {
+      "letter": "W",
+      "slug": "Walker1990DesignHistoryHistory",
+      "path": "/docs/W/Walker1990DesignHistoryHistory.md",
+      "title": "Design history and the history of design",
+      "authors": "Walker, John Albert",
+      "year": "1990",
+      "journal": "",
+      "doi": "",
+      "url": "",
+      "citation_key": "Walker1990DesignHistoryHistory",
+      "displayTitle": "Walker, John Albert (1990). Design history and the history of design",
+      "theoretical_framework_area_id": "1",
+      "theoretical_framework_area": "Critical design historiography",
+      "literature_cluster_id": "a",
+      "literature_cluster": "Canon + intellectual lineage",
+      "zotero_filing_path": "Theoretical framework / 1. Critical design historiography / a) Canon + intellectual lineage",
+      "source_type": "Core text",
+      "project_tags": [
+        "Theoretical framework",
+        "E&PDE"
+      ],
+      "literature_clusters": [
+        "a) Canon + intellectual lineage"
+      ],
+      "noteDate": "17 Dec 2026",
+      "noteDateMs": 1797465600000,
+      "mtimeMs": 1797505450663.0686,
+      "category": "1. Critical design historiography"
     },
     {
       "letter": "W",
@@ -5135,8 +5196,8 @@
         "authors": "Haraway, Donna",
         "year": "1988",
         "journal": "Feminist Studies",
-        "doi": "10.2307/3178066.",
-        "url": "",
+        "doi": "10.2307/3178066",
+        "url": "https://doi.org/10.2307/3178066",
         "citation_key": "2026SituatedKnowledgesScience",
         "displayTitle": "Haraway, Donna (1988). Situated knowledges: the science question in feminism and the privilege of partial perspective — Feminist Studies",
         "theoretical_framework_area_id": "4",
@@ -5146,14 +5207,15 @@
         "zotero_filing_path": "Theoretical framework / 4. Feminist + situated knowledge / a) Canon + intellectual lineage",
         "source_type": "Core text",
         "project_tags": [
-          "Theoretical framework"
+          "Theoretical framework",
+          "E&PDE"
         ],
         "literature_clusters": [
           "a) Canon + intellectual lineage"
         ],
-        "noteDate": "01 Oct 2026, 09:29",
-        "noteDateMs": 1790843340000,
-        "mtimeMs": 1790843642963.3125,
+        "noteDate": "17 Dec 2026",
+        "noteDateMs": 1797465600000,
+        "mtimeMs": 1797505450662.7432,
         "category": "4. Feminist + situated knowledge"
       },
       {
@@ -6754,6 +6816,36 @@
       },
       {
         "letter": "S",
+        "slug": "Schon1983ReflectivePractitionerHow",
+        "path": "/docs/S/Schon1983ReflectivePractitionerHow.md",
+        "title": "The reflective practitioner: how professionals think in action",
+        "authors": "Schön, Donald A.",
+        "year": "1983",
+        "journal": "",
+        "doi": "",
+        "url": "",
+        "citation_key": "Schon1983ReflectivePractitionerHow",
+        "displayTitle": "Schön, Donald A. (1983). The reflective practitioner: how professionals think in action",
+        "theoretical_framework_area_id": "1",
+        "theoretical_framework_area": "Critical design historiography",
+        "literature_cluster_id": "a",
+        "literature_cluster": "Canon + intellectual lineage",
+        "zotero_filing_path": "Theoretical framework / 1. Critical design historiography / a) Canon + intellectual lineage",
+        "source_type": "Core text",
+        "project_tags": [
+          "Theoretical framework",
+          "E&PDE"
+        ],
+        "literature_clusters": [
+          "a) Canon + intellectual lineage"
+        ],
+        "noteDate": "17 Dec 2026",
+        "noteDateMs": 1797465600000,
+        "mtimeMs": 1797505450662.9373,
+        "category": "1. Critical design historiography"
+      },
+      {
+        "letter": "S",
         "slug": "Selyshcheva2026GenerativeAIHistorical",
         "path": "/docs/S/Selyshcheva2026GenerativeAIHistorical.md",
         "title": "Generative AI as a historical source: source criticism, citation integrity, and the jagged frontier of digital history",
@@ -6905,6 +6997,36 @@
       }
     ],
     "W": [
+      {
+        "letter": "W",
+        "slug": "Walker1990DesignHistoryHistory",
+        "path": "/docs/W/Walker1990DesignHistoryHistory.md",
+        "title": "Design history and the history of design",
+        "authors": "Walker, John Albert",
+        "year": "1990",
+        "journal": "",
+        "doi": "",
+        "url": "",
+        "citation_key": "Walker1990DesignHistoryHistory",
+        "displayTitle": "Walker, John Albert (1990). Design history and the history of design",
+        "theoretical_framework_area_id": "1",
+        "theoretical_framework_area": "Critical design historiography",
+        "literature_cluster_id": "a",
+        "literature_cluster": "Canon + intellectual lineage",
+        "zotero_filing_path": "Theoretical framework / 1. Critical design historiography / a) Canon + intellectual lineage",
+        "source_type": "Core text",
+        "project_tags": [
+          "Theoretical framework",
+          "E&PDE"
+        ],
+        "literature_clusters": [
+          "a) Canon + intellectual lineage"
+        ],
+        "noteDate": "17 Dec 2026",
+        "noteDateMs": 1797465600000,
+        "mtimeMs": 1797505450663.0686,
+        "category": "1. Critical design historiography"
+      },
       {
         "letter": "W",
         "slug": "Wang2025RAGPlusEnhancingRetrievalAugmentedGeneration",
