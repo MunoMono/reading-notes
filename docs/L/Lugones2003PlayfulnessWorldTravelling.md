@@ -20,8 +20,9 @@ constraints_source: "project/constraints.md"
 bibliography: ../../refs/library.bib
 csl: "https://www.zotero.org/styles/chicago-fullnote-bibliography"
 link-citations: true
-last_updated: "17 Dec 2026, 12:10"
+last_updated: "17 Dec 2026, 12:11"
 ---
+
 **RQ (supervisor verbatim):** How might testamentary traces of contested design knowledge be mobilised to activate the RCA’s DDR archive?  
 **Secondary question:** To what extent ought the ideas that were current at the time to be revisited, and what can the lessons of that period tell us about how we should be thinking about design and design research today?  
 **Primary theoretical-framework area:** 4. Feminist + situated knowledge  

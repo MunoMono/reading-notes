@@ -15,11 +15,13 @@ literature_cluster: "Contemporary bridge literature"
 zotero_filing_path: "Theoretical framework / 1. Critical design historiography / c) Contemporary bridge literature"
 source_type: "Contemporary bridge literature"
 generated_at: "17 Dec 2026"
-last_updated: "17 Dec 2026, 12:10"
+last_updated: "17 Dec 2026, 12:11"
 epde_collection: "E&PDE 2027 conference paper / 04 Contemporary design education and critique"
 project_tags:
   - "Theoretical framework"
-  - "E&PDE"---
+  - "E&PDE"
+---
+
 # Bibliographic basis and scope
 
 Johan Redström, “Certain Uncertainties and the Design of Design Education,” She Ji: The Journal of Design, Economics, and Innovation 6, no. 1 (2020): 83–100, https://doi.org/10.1016/j.sheji.2020.02.001.

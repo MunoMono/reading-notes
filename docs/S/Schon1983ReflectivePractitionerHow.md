@@ -16,13 +16,15 @@ literature_cluster: "Canon + intellectual lineage"
 zotero_filing_path: "Theoretical framework / 1. Critical design historiography / a) Canon + intellectual lineage"
 source_type: "Core text"
 generated_at: "17 Dec 2026"
-last_updated: "17 Dec 2026, 12:10"
+last_updated: "17 Dec 2026, 12:11"
 epde_collection: "E&PDE 2027 conference paper / 03 Design epistemology and methodology"
 publisher: "Basic Books"
 url: ""
 project_tags:
   - "Theoretical framework"
-  - "E&PDE"---
+  - "E&PDE"
+---
+
 # Bibliographic basis and scope
 
 Donald A. Schön, *The Reflective Practitioner: How Professionals Think in Action* (New York: Basic Books, 1983).

@@ -13,7 +13,7 @@ bibliography: ../../refs/library.bib
 csl: "https://www.zotero.org/styles/chicago-fullnote-bibliography"
 link-citations: true
 generated_at: "19 Mar 2026"
-last_updated: "17 Dec 2026, 12:10"
+last_updated: "17 Dec 2026, 12:11"
 north_star_source: "project/north-star.yml"
 constraints_source: "project/constraints.md"
 project_rq_verbatim: "How might testamentary traces of contested design knowledge be mobilised to activate the RCA’s DDR archive?"
@@ -31,7 +31,9 @@ literature_cluster_id: "c"
 literature_cluster: "Contemporary bridge literature"
 zotero_filing_path: "Theoretical framework / 3. Critical computational approaches / c) Contemporary bridge literature"
 project_tags:
-  - "Theoretical framework"---
+  - "Theoretical framework"
+---
+
 **RQ (supervisor verbatim):** How might testamentary traces of contested design knowledge be mobilised to activate the RCA’s DDR archive?  
 **Secondary question:** To what extent ought the ideas that were current at the time to be revisited, and what can the lessons of that period tell us about how we should be thinking about design and design research today?  
 **Primary theoretical-framework area:** 3. Critical computational approaches  

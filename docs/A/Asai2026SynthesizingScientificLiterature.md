@@ -8,7 +8,7 @@ doi: "10.1038/s41586-025-10072-4"
 bibliography: ../../refs/library.bib
 csl: "https://www.zotero.org/styles/chicago-fullnote-bibliography"
 link-citations: true
-last_updated: "17 Dec 2026, 12:10"
+last_updated: "17 Dec 2026, 12:11"
 project_rq_verbatim: "How might testamentary traces of contested design knowledge be mobilised to activate the RCA’s DDR archive?"
 project_rq_working: "How might testamentary traces of contested design knowledge be mobilised to activate the RCA’s DDR archive?"
 project_rq_secondary: "To what extent ought the ideas that were current at the time to be revisited, and what can the lessons of that period tell us about how we should be thinking about design and design research today?"
@@ -28,7 +28,9 @@ literature_cluster_id: "c"
 literature_cluster: "Contemporary bridge literature"
 zotero_filing_path: "Theoretical framework / 3. Critical computational approaches / c) Contemporary bridge literature"
 north_star_source: "project/north-star.yml"
-constraints_source: "project/constraints.md"---
+constraints_source: "project/constraints.md"
+---
+
 # Constraints (anti-bloat / anti-hallucination)
 - No page cite → TODO (needs page / verification)
 - Substantive source → at least 6 critical claims; major canonical source → normally 6–8 or more where warranted

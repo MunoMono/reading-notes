@@ -14,8 +14,10 @@ source_type: "Core text"
 project_tags:
   - "Theoretical framework"
 generated_at: "14 Oct 2026"
-last_updated: "17 Dec 2026, 12:10"
-zotero_filing_path: "Theoretical framework / 4. Feminist + situated knowledge / a) Canon + intellectual lineage"---
+last_updated: "17 Dec 2026, 12:11"
+zotero_filing_path: "Theoretical framework / 4. Feminist + situated knowledge / a) Canon + intellectual lineage"
+---
+
 # Bibliographic basis and scope
 
 In The Design History Reader (Bloomsbury Visual Arts), pp. 385–389; DOI 10.5040/9781350133532.ch-062. These particulars describe the Zotero edition, not necessarily the work's first appearance.

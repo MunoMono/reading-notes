@@ -15,11 +15,13 @@ literature_cluster: "Contemporary bridge literature"
 zotero_filing_path: "Theoretical framework / 1. Critical design historiography / c) Contemporary bridge literature"
 source_type: "Contemporary bridge literature (UK engineering education policy report)"
 generated_at: "17 Dec 2026"
-last_updated: "17 Dec 2026, 12:10"
+last_updated: "17 Dec 2026, 12:11"
 epde_collection: "E&PDE 2027 conference paper / 04 Contemporary design education and critique"
 project_tags:
   - "Theoretical framework"
-  - "E&PDE"---
+  - "E&PDE"
+---
+
 # Bibliographic basis and scope
 
 Rhys Morgan and Gabin Kayumbi, *Data-Centric Engineering and AI Skills for Engineers* (London: Royal Academy of Engineering; The Alan Turing Institute; Lloyd’s Register Foundation, May 2026), ISBN 978-1-909327-58-0. [Official report landing page](https://www.raeng.org.uk/data-centric-engineering-ai-skills-report).

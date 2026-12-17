@@ -13,7 +13,7 @@ bibliography: ../../refs/library.bib
 csl: "https://www.zotero.org/styles/chicago-fullnote-bibliography"
 link-citations: true
 generated_at: "18 Mar 2026"
-last_updated: "17 Dec 2026, 12:10"
+last_updated: "17 Dec 2026, 12:11"
 north_star_source: "project/north-star.yml"
 constraints_source: "project/constraints.md"
 
@@ -30,7 +30,9 @@ zotero_filing_path: "Theoretical framework / 3. Critical computational approache
 source_type: "Core text"
 project_tags:
   - "Theoretical framework"
-  - "Turin"---
+  - "Turin"
+---
+
 **Page-reference note:** The Zotero PDF is an online *Digital Humanities Quarterly* article without conventional journal page numbering. References below use the **22-page PDF pagination**.
 
 **RQ (supervisor verbatim):** How might testamentary traces of contested design knowledge be mobilised to activate the RCA’s DDR archive?  

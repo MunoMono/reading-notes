@@ -16,7 +16,7 @@ literature_cluster: "Canon + intellectual lineage"
 zotero_filing_path: "Theoretical framework / 4. Feminist + situated knowledge / a) Canon + intellectual lineage"
 source_type: "Core text"
 generated_at: "17 Dec 2026"
-last_updated: "17 Dec 2026, 12:10"
+last_updated: "17 Dec 2026, 12:11"
 epde_collection: "E&PDE 2027 conference paper / 02 Situated and feminist knowledge"
 original_template_generated_at: "01 Oct 2026, 09:29"
 journal: "Feminist Studies"
@@ -24,7 +24,9 @@ doi: "10.2307/3178066"
 url: "https://doi.org/10.2307/3178066"
 project_tags:
   - "Theoretical framework"
-  - "E&PDE"---
+  - "E&PDE"
+---
+
 # Bibliographic basis and scope
 
 Donna Haraway, “Situated Knowledges: The Science Question in Feminism and the Privilege of Partial Perspective,” *Feminist Studies* 14, no. 3 (1988): 575–599, https://doi.org/10.2307/3178066.

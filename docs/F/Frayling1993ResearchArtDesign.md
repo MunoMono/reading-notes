@@ -25,7 +25,9 @@ model_strand_label: "Bridge text"
 model_subcluster: "S2.1 Bridge text"
 source_type: "Context / supporting"
 constraints_source: "project/constraints.md"
-last_updated: "17 Dec 2026, 12:10"---
+last_updated: "17 Dec 2026, 12:11"
+---
+
 **RQ (supervisor verbatim):** How might testamentary traces of contested design knowledge be mobilised to activate the RCA’s DDR archive?  
 **RQ (working):** How might testamentary traces of contested design knowledge be mobilised to activate the RCA’s DDR archive?  
 **Secondary question:** To what extent ought the ideas that were current at the time to be revisited, and what can the lessons of that period tell us about how we should be thinking about design and design research today?  

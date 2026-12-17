@@ -14,8 +14,10 @@ source_type: "Core text"
 project_tags:
   - "Theoretical framework"
 generated_at: "14 Oct 2026"
-last_updated: "17 Dec 2026, 12:10"
-zotero_filing_path: "Theoretical framework / 4. Feminist + situated knowledge / a) Canon + intellectual lineage"---
+last_updated: "17 Dec 2026, 12:11"
+zotero_filing_path: "Theoretical framework / 4. Feminist + situated knowledge / a) Canon + intellectual lineage"
+---
+
 # Bibliographic basis and scope
 
 Women's Press, London. Edited collection; do not attribute every chapter's claims to the editors. Zotero ISBN: 978-0-7043-4110-4.

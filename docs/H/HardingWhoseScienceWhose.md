@@ -14,8 +14,10 @@ source_type: "Core text"
 project_tags:
   - "Theoretical framework"
 generated_at: "14 Oct 2026"
-last_updated: "17 Dec 2026, 12:10"
-zotero_filing_path: "Theoretical framework / 4. Feminist + situated knowledge / a) Canon + intellectual lineage"---
+last_updated: "17 Dec 2026, 12:11"
+zotero_filing_path: "Theoretical framework / 4. Feminist + situated knowledge / a) Canon + intellectual lineage"
+---
+
 # Bibliographic basis and scope
 
 Cornell University Press (1991). Zotero lists the shortened title Whose Science? Whose Knowledge?; the publisher catalogue supplies the subtitle. ISBN 978-0-8014-9746-9.

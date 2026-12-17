@@ -13,7 +13,7 @@ bibliography: ../../refs/library.bib
 csl: "https://www.zotero.org/styles/chicago-fullnote-bibliography"
 link-citations: true
 generated_at: "05 Oct 2026"
-last_updated: "17 Dec 2026, 12:10"
+last_updated: "17 Dec 2026, 12:11"
 north_star_source: "project/north-star.yml"
 constraints_source: "project/constraints.md"
 
@@ -29,7 +29,9 @@ literature_cluster: "Canon + intellectual lineage"
 zotero_filing_path: "Theoretical framework / 2. Critical archival theory / a) Canon + intellectual lineage"
 source_type: "Canonical critical archival theory"
 project_tags:
-  - "Theoretical framework"---
+  - "Theoretical framework"
+---
+
 **RQ (supervisor verbatim):** How might testamentary traces of contested design knowledge be mobilised to activate the RCA’s DDR archive?  
 **Secondary question:** To what extent ought the ideas that were current at the time to be revisited, and what can the lessons of that period tell us about how we should be thinking about design and design research today?  
 **Primary theoretical-framework area:** 2. Critical archival theory  

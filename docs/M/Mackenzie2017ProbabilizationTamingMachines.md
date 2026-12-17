@@ -14,7 +14,7 @@ bibliography: ../../refs/library.bib
 csl: "https://www.zotero.org/styles/chicago-fullnote-bibliography"
 link-citations: true
 generated_at: "12 Oct 2026"
-last_updated: "17 Dec 2026, 12:10"
+last_updated: "17 Dec 2026, 12:11"
 north_star_source: "project/north-star.yml"
 constraints_source: "project/constraints.md"
 
@@ -32,7 +32,9 @@ source_type: "Core text"
 project_tags:
   - "Theoretical framework"
 source_coverage: "21 scanned pages covering printed pp. 103–113 and 115–124; printed p. 114 MISSING from supplied PDF"
-source_completeness: "Incomplete: one printed page absent"---
+source_completeness: "Incomplete: one printed page absent"
+---
+
 **RQ (supervisor verbatim):** How might testamentary traces of contested design knowledge be mobilised to activate the RCA’s DDR archive?  
 **Secondary question:** To what extent ought the ideas that were current at the time to be revisited, and what can the lessons of that period tell us about how we should be thinking about design and design research today?  
 **Primary theoretical-framework area:** 3. Critical computational approaches  

@@ -15,11 +15,13 @@ literature_cluster: "Contemporary bridge literature"
 zotero_filing_path: "Theoretical framework / 1. Critical design historiography / c) Contemporary bridge literature"
 source_type: "Contemporary bridge literature"
 generated_at: "17 Dec 2026"
-last_updated: "17 Dec 2026, 12:10"
+last_updated: "17 Dec 2026, 12:11"
 epde_collection: "E&PDE 2027 conference paper / 04 Contemporary design education and critique"
 project_tags:
   - "Theoretical framework"
-  - "E&PDE"---
+  - "E&PDE"
+---
+
 # Bibliographic basis and scope
 
 Lou Grimal and Fabian Schäfer, “Assessing Competencies for Sustainability in Engineering Education – Proposal of Method through a Pilot Study,” in Proceedings of the International Conference on Engineering and Product Design Education, EPDE 2024 (The Design Society, 2024), 312–317, https://doi.org/10.35199/EPDE.2024.53.
