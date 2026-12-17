@@ -27,7 +27,7 @@ model_strand: "S2"
 model_strand_label: "Recording, organising, and obscuring traces"
 model_subcluster: "S2.1 Bridge text"
 source_type: "Bridge text"
-last_updated: "17 Dec 2026, 11:44"---
+last_updated: "17 Dec 2026, 12:10"---
 **RQ (supervisor verbatim):** How might testamentary traces of contested design knowledge be mobilised to activate the RCA’s DDR archive?  
 **RQ (working):** How might testamentary traces of contested design knowledge be mobilised to activate the RCA’s DDR archive?  
 **Secondary question:** To what extent ought the ideas that were current at the time to be revisited, and what can the lessons of that period tell us about how we should be thinking about design and design research today?  

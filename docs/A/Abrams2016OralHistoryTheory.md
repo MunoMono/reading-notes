@@ -11,7 +11,7 @@ bibliography: ../../refs/library.bib
 csl: "https://www.zotero.org/styles/chicago-fullnote-bibliography"
 link-citations: true
 generated_at: "05 Oct 2026"
-last_updated: "17 Dec 2026, 11:44"
+last_updated: "17 Dec 2026, 12:10"
 north_star_source: "project/north-star.yml"
 constraints_source: "project/constraints.md"
 

@@ -10,7 +10,7 @@ bibliography: ../../refs/library.bib
 csl: "https://www.zotero.org/styles/chicago-fullnote-bibliography"
 link-citations: true
 generated_at: "27 May 2026, 09:24"
-last_updated: "17 Dec 2026, 11:44"
+last_updated: "17 Dec 2026, 12:10"
 project_tags:
   - "Theoretical framework"
 theoretical_framework_area_id: "3"

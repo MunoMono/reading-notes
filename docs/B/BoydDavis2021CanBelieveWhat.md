@@ -30,7 +30,7 @@ zotero_filing_path: "Theoretical framework / 3. Critical computational approache
 project_tags:
   - "Turin"
   - "Theoretical framework"
-last_updated: "17 Dec 2026, 11:44"
+last_updated: "17 Dec 2026, 12:10"
 north_star_source: "project/north-star.yml"
 constraints_source: "project/constraints.md"---
 **RQ (supervisor verbatim):** How might testamentary traces of contested design knowledge be mobilised to activate the RCA’s DDR archive?  
