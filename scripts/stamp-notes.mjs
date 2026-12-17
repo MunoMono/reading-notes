@@ -35,7 +35,7 @@ function updateFrontmatter(raw, stampLine) {
     } else {
       newFm = fm.trimEnd() + `\n${stampLine}\n`;
     }
-    return raw.replace(fmRe, `---\n${newFm}---\n`);
+    return raw.replace(fmRe, () => `---\n${newFm.trimEnd()}\n---\n\n`);
   } else {
     return `---\n${stampLine}\n---\n\n${raw}`;
   }
