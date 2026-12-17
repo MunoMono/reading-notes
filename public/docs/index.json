@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:04:10.787Z",
+  "updatedAt": "2026-12-17T12:08:46.649Z",
   "entries": [
     {
       "letter": "A",
@@ -2647,6 +2647,36 @@
       "noteDateMs": 1773792000000,
       "mtimeMs": 1797504136121.9275,
       "category": "3. Critical computational approaches"
+    },
+    {
+      "letter": "M",
+      "slug": "DatacentricEngineeringAI",
+      "path": "/docs/M/DatacentricEngineeringAI.md",
+      "title": "Data-centric engineering and AI skills for engineers",
+      "authors": "Morgan, Rhys; Kayumbi, Gabin",
+      "year": "2026",
+      "journal": "",
+      "doi": "",
+      "url": "https://www.raeng.org.uk/data-centric-engineering-ai-skills-report",
+      "citation_key": "DatacentricEngineeringAI",
+      "displayTitle": "Morgan, Rhys; Kayumbi, Gabin (2026). Data-centric engineering and AI skills for engineers",
+      "theoretical_framework_area_id": "1",
+      "theoretical_framework_area": "Critical design historiography",
+      "literature_cluster_id": "c",
+      "literature_cluster": "Contemporary bridge literature",
+      "zotero_filing_path": "Theoretical framework / 1. Critical design historiography / c) Contemporary bridge literature",
+      "source_type": "Contemporary bridge literature (UK engineering education policy report)",
+      "project_tags": [
+        "Theoretical framework",
+        "E&PDE"
+      ],
+      "literature_clusters": [
+        "c) Contemporary bridge literature"
+      ],
+      "noteDate": "17 Dec 2026",
+      "noteDateMs": 1797465600000,
+      "mtimeMs": 1797509326649,
+      "category": "1. Critical design historiography"
     },
     {
       "letter": "M",
@@ -6272,6 +6302,36 @@
         "noteDateMs": 1773792000000,
         "mtimeMs": 1797504136121.9275,
         "category": "3. Critical computational approaches"
+      },
+      {
+        "letter": "M",
+        "slug": "DatacentricEngineeringAI",
+        "path": "/docs/M/DatacentricEngineeringAI.md",
+        "title": "Data-centric engineering and AI skills for engineers",
+        "authors": "Morgan, Rhys; Kayumbi, Gabin",
+        "year": "2026",
+        "journal": "",
+        "doi": "",
+        "url": "https://www.raeng.org.uk/data-centric-engineering-ai-skills-report",
+        "citation_key": "DatacentricEngineeringAI",
+        "displayTitle": "Morgan, Rhys; Kayumbi, Gabin (2026). Data-centric engineering and AI skills for engineers",
+        "theoretical_framework_area_id": "1",
+        "theoretical_framework_area": "Critical design historiography",
+        "literature_cluster_id": "c",
+        "literature_cluster": "Contemporary bridge literature",
+        "zotero_filing_path": "Theoretical framework / 1. Critical design historiography / c) Contemporary bridge literature",
+        "source_type": "Contemporary bridge literature (UK engineering education policy report)",
+        "project_tags": [
+          "Theoretical framework",
+          "E&PDE"
+        ],
+        "literature_clusters": [
+          "c) Contemporary bridge literature"
+        ],
+        "noteDate": "17 Dec 2026",
+        "noteDateMs": 1797465600000,
+        "mtimeMs": 1797509326649,
+        "category": "1. Critical design historiography"
       },
       {
         "letter": "M",
